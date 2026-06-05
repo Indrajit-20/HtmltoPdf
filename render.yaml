@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: html2pdf-converter
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
